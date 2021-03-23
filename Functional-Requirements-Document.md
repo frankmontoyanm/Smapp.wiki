@@ -11,3 +11,12 @@ Functional Requirements
 |8| A user should be able to post content | High | None|
 |9| A user should be able to edit content they have created | High | None |
 |10| A user should be able to share content to other platforms | Low | None |
+|11| A user should be able to input information to register for an account | High | None|
+|12| A user should be able to verify his information to register for an account | High | None |
+|13| A user should be able to sort content they are viewing | Low | None |
+|14| A user should be able to access friends list | High | None|
+|15| A user should be able to add or remove a friend | High | None |
+|16| A user should be able to delete their account | Low | None |
+|17| A user should be able to manage their privacy settings | Low | None |
+|18| A user should be able to add a profile picture | Low | None |
+|19| A user should be able to create a profile | Low | None |
