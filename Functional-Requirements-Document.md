@@ -20,3 +20,4 @@ Functional Requirements
 |17| A user should be able to manage their privacy settings | High | None |
 |18| A user should be able to add a profile picture | High | None |
 |19| A user should be able to create a profile | High | None |
+|20| A user should be able to post videos, text, or images | High | None |
